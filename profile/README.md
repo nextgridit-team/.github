@@ -11,11 +11,13 @@ Aegis gives operators control over what reaches an application, which domains a 
 
 | What you want to do | Start here |
 | --- | --- |
-| Protect a website or API | **[Aegis WAF](https://github.com/nextgridit-team/Aegis-WAF)** is a self-hosted reverse proxy with OWASP CRS, automatic TLS, and per-application policies. |
+| Protect a website or API | **[Aegis WAF](https://github.com/nextgridit-team/Aegis-WAF)** is a self-hosted reverse proxy with OWASP CRS, automatic TLS, and per-application policies. `v0.1.0-rc1` |
 | Change DNS policy during an incident | **[Aegis DNS](https://github.com/nextgridit-team/Aegis-DNS)** is a DNS firewall in development. Its quick start shows how to apply a scoped block, check the DNS answer, and reverse the change. |
 | Add blocking to a resolver you already run | **[DNS Blocking](https://github.com/nextgridit-team/DNS_Blocking)** publishes hosts and RPZ feeds. Pick the format your resolver supports and subscribe to a stable URL. |
-| Give an agent access to an internal API | **[Aegis API-MCP](https://github.com/nextgridit-team/Aegis-API-MCP)** exposes selected HTTP endpoints as Model Context Protocol tools and keeps upstream credentials on the gateway. |
-| Give an agent limited SSH access | **[Aegis SSH-MCP](https://github.com/nextgridit-team/Aegis-SSH-MCP)** checks requested commands against rules for each host and logs the commands it runs. |
+| Give an agent access to an internal API | **[Aegis API-MCP](https://github.com/nextgridit-team/Aegis-API-MCP)** exposes selected HTTP endpoints as Model Context Protocol tools and keeps upstream credentials on the gateway. `1.0` |
+| Give an agent limited SSH access | **[Aegis SSH-MCP](https://github.com/nextgridit-team/Aegis-SSH-MCP)** checks requested commands against rules for each host and logs the commands it runs. `1.00` |
+
+Every repository here is MIT licensed and free to self-host; there is no paid tier and no support plan. Walkthroughs and current availability: [product directory](https://www.nextgridit.com/products/).
 
 ## Detection research and development previews
 
